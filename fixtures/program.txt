@@ -1,0 +1,4 @@
+grid habitat at 1m
+let edge = count(ref reed around [-1..1, -1..1]) when mask marsh
+let belt = min(edge around [-1..1, 0..0])
+publish edge, belt

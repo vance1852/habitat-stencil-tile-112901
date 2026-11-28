@@ -1,0 +1,156 @@
+{
+  "declaredBounds": [
+    0,
+    0,
+    6,
+    3
+  ],
+  "boundaryPolicy": "outside-masked",
+  "mask": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ]
+  ],
+  "tiles": [
+    {
+      "id": "L",
+      "rect": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "rev": 2,
+      "grid": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "R",
+      "rect": [
+        3,
+        0,
+        6,
+        3
+      ],
+      "rev": 1,
+      "grid": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          null,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ]
+    }
+  ],
+  "late": {
+    "id": "R",
+    "rect": [
+      3,
+      0,
+      6,
+      3
+    ],
+    "rev": 2,
+    "grid": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ]
+  },
+  "devices": {
+    "pocket": {
+      "capacity": 15
+    },
+    "desk": {
+      "capacity": 36
+    }
+  },
+  "requests": [
+    {
+      "revision": 2,
+      "rect": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "layer": "belt"
+    },
+    {
+      "revision": 2,
+      "rect": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "layer": "edge"
+    }
+  ],
+  "deviceGeometry": {
+    "width": 6,
+    "height": 3,
+    "channels": [
+      "reed",
+      "marsh"
+    ]
+  }
+}
