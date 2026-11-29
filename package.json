@@ -1,0 +1,15 @@
+{
+  "name": "wetland-grid-neighborhood",
+  "version": "1.0.0",
+  "description": "可反复编译的格网邻域语言：同一套指标在整图与分块调查上同口径计算，保留未知格并追踪调查版本。",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test",
+    "cli": "node src/cli.mjs"
+  },
+  "license": "UNLICENSED"
+}

@@ -1,0 +1,4 @@
+# 未声明边界处理：存在位移窗口，却没有 boundary 声明，编译期报错。
+grid habitat at 1m
+let shifted = sum(ref reed around [0..1, 0..0])
+publish shifted

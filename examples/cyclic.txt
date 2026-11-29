@@ -1,0 +1,6 @@
+# 相互依赖的公式：a 依赖 b，b 又依赖 a，编译期指出环位置。
+grid habitat at 1m
+boundary outside-masked
+let a = count(b around [-1..0, 0..0])
+let b = sum(a around [0..0, -1..0])
+publish a

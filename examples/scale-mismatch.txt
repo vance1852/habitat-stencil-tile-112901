@@ -1,0 +1,8 @@
+# 尺度混用：habitat 为 1m，canopy 为 2m，同一公式引用两者，编译期报错。
+grid habitat at 1m
+grid canopy at 2m
+boundary outside-masked
+let edge = count(ref reed around [-1..1, -1..1]) when mask marsh
+# canopy 是 2m 格网，与 1m 的 edge 在同一公式里逐点相加。
+let mixed = edge + count(canopy around [0..1, 0..1])
+publish edge, mixed
